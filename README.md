@@ -500,6 +500,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 
 > Robotics, drones and physical AI.
 
+- <img height="14" src="https://avatars.githubusercontent.com/tia-forge" alt="TiaLink logo"> [TiaLink](https://github.com/tia-forge/tialink) - Windows gateway (a local MCP server) that lets an agent drive a live Siemens TIA Portal project through Openness: read the project tree and block sources, create and edit SCL and LAD, compile, download to PLCSIM Advanced, read back. 48 tools, V17-V21, read-only without a licence.
 - <img height="14" src="https://avatars.githubusercontent.com/u/224125194?s=200&v=4" alt="Extelligence Logo"> [Bagel](https://github.com/Extelligence-ai/bagel) - ChatGPT for physical data. Troubleshoot your robots and drones with natural language. No fuss.
 
 <br />
